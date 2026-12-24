@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">متصفح خفيف</string>
+    <string name="search_hint">اكتب رابطًا أو ابحث في الإنترنت…</string>
+    <string name="subtitle_waiting">فعّل الترجمة الإنجليزية (CC) في الفيديو لتظهر هنا بالعربية فورًا…</string>
+    <string name="subtitle_downloading">جارٍ تنزيل نموذج الترجمة العربي بدون إنترنت…</string>
+    <string name="data_saver_title">توفير البيانات وحجب الإعلانات</string>
+    <string name="data_saver_ads">حجب الإعلانات والمتتبعات</string>
+    <string name="data_saver_ads_desc">يمنع تحميل الإعلانات الثقيلة والسكربتات لتسريع التصفح وتوفير الباقة</string>
+    <string name="data_saver_images">إيقاف تحميل الصور</string>
+    <string name="data_saver_images_desc">أقصى توفير للإنترنت — يوقف الصور أثناء تصفح المقالات</string>
+    <string name="data_saver_autoplay">منع التشغيل التلقائي للفيديو</string>
+    <string name="data_saver_autoplay_desc">يمنع الفيديوهات من استهلاك الباقة قبل الضغط على تشغيل</string>
+    <string name="model_section">ترجمة الفيديو بدون إنترنت (ML Kit)</string>
+    <string name="model_ready">النموذج جاهز — الترجمة لا تستهلك إنترنت</string>
+    <string name="model_missing">غير منزّل (~30 MB لمرة واحدة فقط)</string>
+    <string name="model_download">تنزيل النموذج</string>
+</resources>
